@@ -8,11 +8,12 @@
 - Cursos de Especialización
 
 ## 🔗 Enlaces importantes
-- [Web oficial](https://iesalisal.github.io)
-- [Educantabria](https://www.educantabria.es/web/ies-alisal)
+- [Github.io Web oficial](https://iesalisal.github.io)
+- [IES Alisal en Educantabria](https://www.educantabria.es/web/ies-alisal)
 - [Programaciones FP](https://profp.iesalisal.es/bienvenida)
 - [Instagram](https://www.instagram.com/iesalisal/?hl=es)
 - [YouTube](https://www.youtube.com/@iesalisal3585)
+- [🔍 Buscador de Centros](https://www.educantabria.es/centros/buscador-de-centros/39013101-ies-alisal)
 
 ## 📧 Contacto
 Email: ies.alisal@educantabria.es
